@@ -39,3 +39,7 @@ Traveling together is not only more environmentally friendly but also more fun! 
 ## Getting to the venue
 
 You can find all you need to know about how to get to the venue [on this page](../location/#getting-to-the-venue).
+
+## Where we come from
+
+{{< map_svg >}}

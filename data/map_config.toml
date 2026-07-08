@@ -1,0 +1,113 @@
+
+
+[viewbox]
+  x = 169.6
+  y = 170.8
+  w = 238.6
+  h = 349.2
+[cities.erlangen]
+  number = 9
+  x = 311.8
+  y = 345.1
+
+[cities.innsbruck]
+  number = 1
+  x = 315.7
+  y = 373.5
+
+[cities.trento]
+  number = 4
+  x = 313.6
+  y = 387.8
+
+[cities.berlin]
+  number = 1
+  x = 330.1
+  y = 308.3
+
+[cities.palermo]
+  number = 1
+  x = 338.0
+  y = 486.3
+
+[cities.london]
+  number = 3
+  x = 225.5
+  y = 313.3
+
+[cities.langenselbold]
+  number = 11
+  x = 296.0
+  y = 338.0
+
+[cities.brescia]
+  number = 10
+  x = 307.4
+  y = 391.9
+
+[cities.rome]
+  number = 6
+  x = 327.4
+  y = 439.5
+
+[cities.milan]
+  number = 9
+  x = 296.4
+  y = 395.8
+
+[cities.leuven]
+  number = 2
+  x = 261.9
+  y = 327.3
+
+[cities.aachen]
+  number = 1
+  x = 272.6
+  y = 329.6
+
+[cities.munich]
+  number = 4
+  x = 317.1
+  y = 362.7
+
+[cities.stockholm]
+  number = 1
+  x = 357.0
+  y = 220.8
+
+[cities.utrecht]
+  number = 3
+  x = 266.2
+  y = 312.9
+
+[cities.darmstadt]
+  number = 2
+  x = 292.8
+  y = 341.7
+
+[cities.copenhagen]
+  number = 2
+  x = 322.2
+  y = 270.4
+
+[cities.vienna]
+  number = 1
+  x = 358.2
+  y = 358.3
+
+[cities.leeds]
+  number = 2
+  x = 219.6
+  y = 283.0
+
+[cities.bardolino]
+  number = 1
+  x = 309.8
+  y = 395.0
+
+[cities.brussels]
+  number = 3
+  x = 259.1
+  y = 327.4
+
+

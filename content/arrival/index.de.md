@@ -39,3 +39,7 @@ Gemeinsam zu reisen ist nicht nur umweltfreundlicher, sondern macht auch mehr Sp
 ## Anreise zur Location
 
 Alles wichtige zur Anreise zur Location haben wir [hier zusammengefasst](../location/#anfahrt-zur-location).
+
+## Woher wir kommen
+
+{{< map_svg >}}

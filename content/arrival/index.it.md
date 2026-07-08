@@ -39,3 +39,7 @@ Viaggiare insieme non è solo più ecologico ma anche più divertente! Se siete 
 ## Come arrivare alla location
 
 Informazioni su come raggiungere l'agriturismo le [trovate qui](../location/#come-arrivare).
+
+## Da dove veniamo
+
+{{< map_svg >}}

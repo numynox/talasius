@@ -39,3 +39,7 @@ This will build the site and serve it at `http://localhost:1313/talasius` (or an
 
 *   **Main Configuration**: The main configuration files are located in `config/_default/`.
 *   **Theme**: This site uses the [Blowfish](https://github.com/nunocoracao/blowfish) theme. Theme-specific configuration can be found in `config/_default/params.toml` and other files in that directory.
+
+## Attributions
+
+* The map used on this site (`assets/img/europe.svg`) is based on: [Empty map of Europe.svg](https://commons.wikimedia.org/wiki/File:Empty_map_of_Europe.svg) *by* [Maix](https://commons.wikimedia.org/wiki/User:Maix), Jrcraft Yt, and Bvbv13, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
