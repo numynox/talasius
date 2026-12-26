@@ -38,7 +38,6 @@ function solveQuiz() {
         errorDiv.textContent = errorDiv.dataset.errorNoGps || 'GPS not supported';
         errorDiv.style.display = 'block';
         button.disabled = false;
-        button.textContent = originalText;
         return;
     }
     

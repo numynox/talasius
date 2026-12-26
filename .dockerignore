@@ -1,0 +1,7 @@
+.git
+.github
+.env
+public
+resources
+themes
+compose.yaml

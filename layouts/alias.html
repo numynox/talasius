@@ -43,12 +43,12 @@
 
         var preferLang = getFirstBrowserLanguage()
         if (preferLang.indexOf('de') !== -1) {
-          window.location.replace('de/')
+          window.location.replace('{{ "de/" | absURL }}')
         }
         else if (preferLang.indexOf('it') !== -1) {
-          window.location.replace('it/')
+          window.location.replace('{{ "it/" | absURL }}')
         } else {
-          window.location.replace('en/')
+          window.location.replace('{{ "en/" | absURL }}')
         }
       })()
     </script>

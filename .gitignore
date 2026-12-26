@@ -30,3 +30,6 @@ resources/_gen/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Settings for "docker compose up"
+.env

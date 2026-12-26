@@ -35,6 +35,16 @@ hugo server
 
 This will build the site and serve it at `http://localhost:1313/talasius` (or another port if 1313 is in use). The server supports live reloading, so changes to content or configuration will automatically update the page.
 
+## Running with Docker
+
+```bash
+docker compose up --build
+```
+
+This serves the finished site at `http://localhost:8080`. To change the port or the "Upload photos" links, set `TALASIUS_PORT`, `LINK_EN`, `LINK_DE` and `LINK_IT` in a file named `.env`.
+
+The Dockerfile fetches the theme itself. When you update the theme or Hugo, change the version in the `Dockerfile` too.
+
 ## Configuration
 
 *   **Main Configuration**: The main configuration files are located in `config/_default/`.
