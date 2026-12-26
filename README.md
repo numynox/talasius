@@ -6,9 +6,9 @@ Welcome to the **Talasius** project! This is a static site built with [Hugo](htt
 
 Before you begin, ensure you have the following installed on your system:
 
-*   **Hugo**: You need the **extended** version of Hugo to support the features used by the Blowfish theme.
+*   **Hugo**: Version 0.170.0 to 0.173.0. The Blowfish theme supports these versions (see `themes/blowfish/config.toml`); this site is built with 0.173.0.
     *   [Installation Guide](https://gohugo.io/installation/)
-    *   Verify with: `hugo version` (Look for "extended" in the output)
+    *   Verify with: `hugo version`
 
 ## Installation
 
@@ -33,7 +33,7 @@ To start the local development server:
 hugo server
 ```
 
-This will build the site and serve it at `http://localhost:1313/talasius` (or another port if 1313 is in use). The server supports live reloading, so changes to content or configuration will automatically update the page.
+This will build the site and serve it at `http://localhost:1313` (or another port if 1313 is in use). The server supports live reloading, so changes to content or configuration will automatically update the page.
 
 ## Running with Docker
 
@@ -43,7 +43,7 @@ docker compose up --build
 
 This serves the finished site at `http://localhost:8080`. To change the port or the "Upload photos" links, set `TALASIUS_PORT`, `LINK_EN`, `LINK_DE` and `LINK_IT` in a file named `.env`.
 
-The Dockerfile fetches the theme itself. When you update the theme or Hugo, change the version in the `Dockerfile` too.
+The Dockerfile fetches the theme itself. When you update the theme, change the commit in the `Dockerfile` too. When you update Hugo, change the version in the `Dockerfile` and in `.github/workflows/deploy.yml`.
 
 ## Configuration
 

@@ -38,3 +38,14 @@ export_prompt_team = "Inserisci il nome della tua squadra da includere nell'expo
 
 [shortcode]
 recent_articles = "Informazioni utili"
+
+# The theme has no translation for these yet.
+[error]
+404_home = "Torna alla pagina iniziale"
+
+[nav]
+close_menu = "Chiudi il menu"
+footer_menu = "Menu a piè di pagina"
+main_menu = "Menu principale"
+mobile_menu = "Menu mobile"
+toggle_submenu = "Mostra o nascondi il sottomenu"

@@ -11,8 +11,9 @@
     <script>
       ;(function () {
         // Only do i18n at root,
-        // otherwise, redirect immediately
-        if ('{{ .Page }}' != '') {
+        // otherwise, redirect immediately.
+        // Hugo gives the start page for "/" and for "/en/page/1/", so the address decides.
+        if (!{{ .Page.IsHome }} || /\/page\/\d+\//.test(window.location.pathname)) {
           window.location.replace('{{ .Permalink }}')
           return
         }

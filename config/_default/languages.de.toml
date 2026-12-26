@@ -1,6 +1,6 @@
 disabled = false
-languageCode = "de"
-languageName = "Deutsch"
+locale = "de"
+label = "Deutsch"
 weight = 2
 title = "Giulia & Jannis"
 

@@ -1,9 +1,9 @@
 # The theme is a git submodule. Vesta builds from "git archive", which leaves submodules out,
 # so the same commit is fetched here. When you update the submodule, change it here too.
-FROM ghcr.io/gohugoio/hugo:v0.153.2@sha256:a6ee7b24769996a0e5bee3bb1e600524fc8112235da854d738b395dfe2099025 AS build
+FROM ghcr.io/gohugoio/hugo:v0.173.0@sha256:2999045be0c79080ea9a748daa946ef422350040b91e5c1af5c7330763100250 AS build
 USER root
 WORKDIR /src
-ADD https://github.com/nunocoracao/blowfish.git#8c401da5f7e07512565ad2ba1a79c56a301699df themes/blowfish
+ADD https://github.com/nunocoracao/blowfish.git#f4edd5dc09d9a7c3ef42379342b0170c8c8b2416 themes/blowfish
 COPY . .
 # Placeholders: docker/10-address.sh fills in the address and the links when the container starts.
 ENV HUGO_PARAMS_CALLTOACTIONLINKEN=https://link-en.invalid/ \

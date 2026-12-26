@@ -1,7 +1,7 @@
 <div class="map-container" style="position:relative;border-radius:0.375rem;overflow:hidden;">
   {{ $vb := "0 0 680 520" }}
-  {{ if .Site.Data.map_config.viewbox }}
-    {{ $vb = printf "%v %v %v %v" .Site.Data.map_config.viewbox.x .Site.Data.map_config.viewbox.y .Site.Data.map_config.viewbox.w .Site.Data.map_config.viewbox.h }}
+  {{ if hugo.Data.map_config.viewbox }}
+    {{ $vb = printf "%v %v %v %v" hugo.Data.map_config.viewbox.x hugo.Data.map_config.viewbox.y hugo.Data.map_config.viewbox.w hugo.Data.map_config.viewbox.h }}
   {{ end }}
   <svg viewBox="{{ $vb }}" xmlns="http://www.w3.org/2000/svg">
     {{ $map := resources.Get "img/europe.svg" }}
@@ -13,7 +13,7 @@
       <text x="50%" y="50%" text-anchor="middle">Map image not found</text>
     {{ end }}
 
-    {{ range $key, $city := .Site.Data.map_config.cities }}
+    {{ range $key, $city := hugo.Data.map_config.cities }}
       <circle cx="{{ $city.x }}" cy="{{ $city.y }}" r="{{ add 3 (mul 2.17 (math.Log $city.number)) }}" fill="rgb(40,116,200)" opacity="0.7" />
     {{ end }}
   </svg>
